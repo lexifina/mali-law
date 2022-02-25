@@ -10,4 +10,5 @@ Conscient de l’impérieuse nécessité de situer l’action publique dans un c
 Considérant notre attachement aux valeurs et principes démocratiques inscrits dans la Charte africaine de la démocratie, des élections et de la gouvernance du 30 janvier 2007 de l’Union africaine et dans le Protocole A/SP1/12/01 du 21 décembre 2001 de la CEDEAO sur la démocratie et la bonne gouvernance ;
 Considérant l’urgence et la nécessité de doter le Mali d’organes de transition afin de combler le vide constitutionnel et institutionnel dans la conduite des affaires publiques ;
 Conscient de la nécessité d’une trêve sociale pour permettre aux autorités de la transition de poser les bases de la refondation de l’Etat ;
+Considérant les Recommandations des Assises Nationales de la Refondation de l’Etat des 27, 28, 29 et 30 décembre 2021.
 Adoptons la présente Charte de la Transition qui complète la Constitution du 25 février 1992 et dont le présent préambule est partie intégrante.
