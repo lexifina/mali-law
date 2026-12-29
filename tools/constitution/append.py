@@ -16,7 +16,7 @@ What it does:
      (a new preamble and new arts 1, 2, 4, 5, 9, 11, 12, 13, 22, 25, 26).
 2. Extracts their text with `pdftotext -raw` (poppler), mends the spaces that reading order drops by checking each
    joined word against `pdftotext`'s default output, and parses the Charter and the two laws' new texts.
-3. Writes charte-de-la-transition/ (preambule.md, plan.md, art-NNN.md, README.md) as each version stood and commits it:
+3. Writes textes-constitutionnels/charte-de-la-transition/ (preambule.md, plan.md, art-NNN.md, README.md) as each version stood and commits it:
    the 2020 Charter (in force on adoption, art. 24), then as revised in 2022 and in 2025. Authors are the instruments,
    with addresses that cannot exist; author dates are noon Africa/Bamako (UTC) on the in-force day. Committer:
    Lexifina <mali-law@lexifina.com> at --date (default now), one second apart. Nothing is pushed.
@@ -32,7 +32,7 @@ import re
 import subprocess
 import urllib.request
 
-FOLDER = 'charte-de-la-transition'
+FOLDER = 'textes-constitutionnels/charte-de-la-transition'
 SOURCES = {  # Journal officiel issue: (url, sha256 of the file as retrieved on 2026-12-10)
     '2020': ('https://sgg-mali.ml/JO/2020/mali-jo-2020-17-sp.pdf', '899db93deeca7c7bc16578f5befb46092a920aff8c4084e1ba60f1246685e666'),
     '2022': ('https://sgg-mali.ml/JO/2022/mali-jo-2022-06.pdf', '90ec3a2ae0de46de96e26c121d18118d762b48373de6ca7945fad25f395bde2b'),
